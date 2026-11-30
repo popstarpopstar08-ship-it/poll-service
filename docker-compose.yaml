@@ -1,0 +1,21 @@
+name: poll
+
+services:
+  db:
+    container_name: POLL
+    image: mysql:8.0
+
+    environment:
+      MYSQL_DATABASE: poll_db
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+      MYSQL_ROOT_PASSWORD: root_password
+
+    ports:
+      - "3308:3306"
+
+    volumes:
+      - ./resources/db-migrations:/docker-entrypoint-initdb.d/
+    command: --default-authentication-plugin=mysql_native_password
+
+  

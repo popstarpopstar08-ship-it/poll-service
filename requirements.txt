@@ -1,0 +1,8 @@
+# this page is for the libaries that are necssiraes for making a server
+uvicorn
+fastapi
+pydantic
+databases
+aiomysql
+pydantic-settings
+httpx
